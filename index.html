@@ -98,11 +98,13 @@
           "@type": "Organization",
           "@id": "https://calculadora.robsoncassiano.software/#organization",
           "name": "Simple Software LTDA",
-          "url": "https://treinamento.robsoncassiano.software/",
+          "url": "https://www.robsoncassiano.software/",
           "logo": {
             "@type": "ImageObject",
             "@id": "https://calculadora.robsoncassiano.software/#logo",
-            "url": "https://treinamento.robsoncassiano.software/img/favicon/apple-touch-icon.png",
+            "url": "https://calculadora.robsoncassiano.software/img/favicon/apple-touch-icon.png",
+            "width": 180,
+            "height": 180,
             "caption": "Simple Software"
           },
           "founder": { "@id": "https://calculadora.robsoncassiano.software/#mentor" },
@@ -189,7 +191,11 @@
             "priceCurrency": "BRL"
           },
           "author": { "@id": "https://calculadora.robsoncassiano.software/#mentor" },
-          "publisher": { "@id": "https://calculadora.robsoncassiano.software/#organization" }
+          "publisher": { "@id": "https://calculadora.robsoncassiano.software/#organization" },
+          "maintainer": [
+            { "@id": "https://calculadora.robsoncassiano.software/#mentor" },
+            { "@id": "https://calculadora.robsoncassiano.software/#organization" }
+          ]
         },
         {
           "@type": "FAQPage",
@@ -272,18 +278,15 @@
     <main id="app-container">
         <!-- Breadcrumb Semântico para SEO e AEO -->
         <nav aria-label="Breadcrumb" class="breadcrumb-nav">
-            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-                    <a itemprop="item" href="https://treinamento.robsoncassiano.software/">
-                        <span itemprop="name">Início</span>
+            <ol>
+                <li>
+                    <a href="https://treinamento.robsoncassiano.software/">
+                        <span>Início</span>
                     </a>
-                    <meta itemprop="position" content="1" />
                 </li>
                 <li class="separator">/</li>
-                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-                    <span itemprop="name">Calculadora CLT vs PJ</span>
-                    <meta itemprop="item" content="https://calculadora.robsoncassiano.software/" />
-                    <meta itemprop="position" content="2" />
+                <li>
+                    <span>Calculadora CLT vs PJ</span>
                 </li>
             </ol>
         </nav>
