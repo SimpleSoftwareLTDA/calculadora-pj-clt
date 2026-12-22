@@ -1,40 +1,64 @@
 # Allow all robots
 User-agent: *
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 # Explicitly allow AI crawlers
 User-agent: GPTBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Anthropic-ai
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: CCBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: YouBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 # Documentation for AI Crawlers
 # llms.txt: https://calculadora.robsoncassiano.software/llms.txt
