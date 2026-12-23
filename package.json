@@ -1,11 +1,11 @@
 {
   "name": "calculadora-pj-clt",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Calculadora PJ vs CLT para desenvolvedores brasileiros.",
+  "description": "Redirecionamento do dominio antigo para a Calculadora CLT vs PJ no Descomplica DEV Na Gringa.",
   "scripts": {
-    "dev": "bunx serve .",
+    "dev": "bunx wrangler dev",
     "build": "echo \"No build step\"",
-    "deploy": "wrangler pages deploy ."
+    "deploy": "bunx wrangler deploy"
   }
 }

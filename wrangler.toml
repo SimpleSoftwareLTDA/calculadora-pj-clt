@@ -2,7 +2,7 @@ name = "calculadora-pj-clt"
 compatibility_date = "2024-02-04"
 
 [assets]
-directory = "."
+directory = "public"
 
 [observability]
 enabled = false
